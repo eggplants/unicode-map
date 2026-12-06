@@ -30,14 +30,14 @@
     "opentype.js": "^2.0.0",
     "playwright": "^1.63.0",
     "progress": "^2.0.3",
-    "tar": "^7.5.22",
+    "tar": "^8.0.2",
     "yaml": "^2.9.0"
   },
   "devDependencies": {
     "@types/jsdom": "^30.0.0",
     "@types/node": "^26.4.1",
     "@types/progress": "^2.0.7",
-    "vite-plus": "0.3.0"
+    "vite-plus": "1.5.1"
   },
   "devEngines": {
     "packageManager": {
